@@ -1,0 +1,7 @@
+C:\Users\user\Downloads\Lab10_24-59310-3\Lab10_24-59310-3\ShopEase\bin\Debug\ShopEase.exe.config
+C:\Users\user\Downloads\Lab10_24-59310-3\Lab10_24-59310-3\ShopEase\bin\Debug\ShopEase.exe
+C:\Users\user\Downloads\Lab10_24-59310-3\Lab10_24-59310-3\ShopEase\bin\Debug\ShopEase.pdb
+C:\Users\user\Downloads\Lab10_24-59310-3\Lab10_24-59310-3\ShopEase\obj\Debug\ShopEase.csproj.AssemblyReference.cache
+C:\Users\user\Downloads\Lab10_24-59310-3\Lab10_24-59310-3\ShopEase\obj\Debug\ShopEase.csproj.CoreCompileInputs.cache
+C:\Users\user\Downloads\Lab10_24-59310-3\Lab10_24-59310-3\ShopEase\obj\Debug\ShopEase.exe
+C:\Users\user\Downloads\Lab10_24-59310-3\Lab10_24-59310-3\ShopEase\obj\Debug\ShopEase.pdb
