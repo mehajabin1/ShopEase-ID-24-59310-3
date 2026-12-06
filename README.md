@@ -4,7 +4,7 @@
 **ID:** 24-59310-3  
 **University:** American International University-Bangladesh (AIUB), Department of CSE  
 **Course:** CSC 2210 - Object Oriented Programming 2 (Lab), Fall 2026-2027  
-**Demo video:** `PASTE YOUR YOUTUBE LINK HERE`
+**Demo video:** https://youtu.be/zKpD181Cqp0?si=L0lFT4GFqckCx8Ci
 
 A Windows Forms (C#, .NET Framework 4.8) desktop application. It is the **Shop Owner's product management screen** of ShopEase, a mini marketplace. A shop owner can view, search, add, update and delete **only his own products** in a SQL Server database.
 
@@ -108,4 +108,4 @@ Sample owners (password of every sample user is `1234`; this version lets you pi
 
 ## Demo video
 
-`PASTE YOUR YOUTUBE LINK HERE` - screen recording with voice.
+`https://youtu.be/zKpD181Cqp0?si=L0lFT4GFqckCx8Ci` - screen recording with voice.
